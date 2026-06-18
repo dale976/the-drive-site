@@ -132,7 +132,7 @@ Dark theme. Brand colours:
 |---|---|
 | `brandDark` | `#0B0F12` |
 | `brandTeal` | `#00A896` |
-| `brandGray` | `#1A1F24` |
+| `brandGray` | `#1A2126` |
 
 Custom font: **Road Rage** (`src/fonts/Road_Rage.otf`) — used for the logo only.  
 Body font: system sans-serif stack via Tailwind.
