@@ -57,8 +57,8 @@ export default function LandingPage({ activePage = 'home' }) {
         <div className="absolute inset-0 opacity-[0.03] bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:50px_50px]" />
 
         <div className="relative z-10 text-center max-w-5xl px-6 space-y-8">
-          <div className="inline-flex items-center gap-2 border border-brandTeal/30 bg-brandDark/80 backdrop-blur-md px-5 py-2 text-[11px] font-bold tracking-[0.25em] text-brandTeal uppercase">
-            <span className="w-2 h-2 rounded-full bg-brandTeal animate-pulse" /> Now Booking For 2027 Season
+          <div className="inline-flex items-center gap-2 border border-cyan-400/30 bg-brandDark/80 backdrop-blur-md px-5 py-2 text-[11px] font-bold tracking-[0.25em] text-cyan-400 uppercase">
+            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" /> Now Booking For 2027 Season
           </div>
 
           <h1 className="text-5xl md:text-8xl font-black tracking-tighter leading-none drop-shadow-[0_10px_10px_rgba(0,0,0,0.8)]">
