@@ -14,7 +14,7 @@ export default function Nav({ activePage }) {
       <div className="max-w-7xl mx-auto px-6 h-full flex items-center justify-between">
 
         {/* Logo */}
-        <a href="/" className="flex flex-col cursor-pointer group no-underline">
+        <a href="/" className="flex flex-col items-center cursor-pointer group no-underline">
           <span className="text-[10px] tracking-[0.5em] text-gray-400 font-bold transition group-hover:text-brandTeal">THE</span>
           <span
             style={{ fontFamily: 'RoadRage, sans-serif' }}
