@@ -63,7 +63,7 @@ export default function LandingPage({ activePage = 'home' }) {
 
           <h1 className="text-5xl md:text-8xl font-black tracking-tighter leading-none drop-shadow-[0_10px_10px_rgba(0,0,0,0.8)]">
             DRIVE THE <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-brandTeal via-cyan-400 to-emerald-400 italic font-black">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-brandTeal via-cyan-400 to-emerald-400 italic font-black pr-2">
               EXTRAORDINARY
             </span>
           </h1>
