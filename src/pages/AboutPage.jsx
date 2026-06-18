@@ -69,7 +69,7 @@ export default function AboutPage({ activePage = 'about' }) {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center max-w-xl mx-auto mb-16 space-y-2">
             <span className="text-brandTeal text-xs font-bold tracking-widest uppercase block">The Pillars</span>
-            <h2 className="text-2xl md:text-3xl font-black tracking-tight uppercase">HOW WE CORE OPERATE</h2>
+            <h2 className="text-2xl md:text-3xl font-black tracking-tight uppercase">HOW WE OPERATE</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {pillars.map((pillar, idx) => (
