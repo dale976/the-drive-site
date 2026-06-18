@@ -18,7 +18,7 @@ export default function Nav({ activePage }) {
           <span className="text-[10px] tracking-[0.5em] text-gray-400 font-bold transition group-hover:text-brandTeal">THE</span>
           <span
             style={{ fontFamily: 'RoadRage, sans-serif' }}
-            className="text-3xl font-black italic tracking-wider text-brandTeal -mt-1.5 transform transition group-hover:scale-105"
+            className="text-3xl font-black italic tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-brandTeal via-cyan-400 to-emerald-400 -mt-1.5 transform transition group-hover:scale-105"
           >
             DRIVE
           </span>
