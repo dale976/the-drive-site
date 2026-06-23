@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import logoFullWhite from '../assets/Logo_Full_White.png';
 
 export default function Nav({ activePage }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -15,14 +16,22 @@ export default function Nav({ activePage }) {
 
         {/* Logo */}
         <a href="/" className="flex flex-col items-center cursor-pointer group no-underline">
-          <span className="text-[10px] tracking-[0.5em] text-gray-400 font-bold transition group-hover:text-brandTeal">THE</span>
-          <span
-            style={{ fontFamily: 'RoadRage, sans-serif' }}
-            className="text-3xl font-black italic tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-brandTeal via-cyan-400 to-emerald-400 -mt-1.5 transform transition group-hover:scale-105 pl-4 pr-2"
-          >
-            DRIVE
-          </span>
-          <span className="text-[8px] tracking-[0.18em] text-gray-400 font-bold -mt-1">TOURING COMPANY</span>
+          <div className="relative">
+            <img
+              src={logoFullWhite}
+              alt="The Drive Touring Company"
+              className="h-36 w-auto"
+            />
+            {/*<div className="pointer-events-none absolute inset-0 bg-linear-to-r from-brandTeal via-cyan-400 to-emerald-400 mix-blend-screen opacity-70" />*/}
+          </div>
+          {/*<span className="text-[10px] tracking-[0.5em] text-gray-400 font-bold transition group-hover:text-brandTeal">THE</span>*/}
+          {/*<span*/}
+          {/*  style={{ fontFamily: 'RoadRage, sans-serif' }}*/}
+          {/*  className="text-3xl font-black italic tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-brandTeal via-cyan-400 to-emerald-400 -mt-1.5 transform transition group-hover:scale-105 pl-4 pr-2"*/}
+          {/*>*/}
+          {/*  DRIVE*/}
+          {/*</span>*/}
+          {/*<span className="text-[8px] tracking-[0.18em] text-gray-400 font-bold -mt-1">TOURING COMPANY</span>*/}
         </a>
 
         {/* Desktop nav links */}
